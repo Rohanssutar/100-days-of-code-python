@@ -1,7 +1,7 @@
 age = int(input("What's your age? "))
 
 def life_in_weeks(age):
-    if age < 0:
+    if age <= 0:
         print("Bro, you haven't even spawned yet.")
     elif age > 90:
         print(f"Damn you're young, don't worry about counting your weeks!")
