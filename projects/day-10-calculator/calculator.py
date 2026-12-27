@@ -39,10 +39,10 @@ def calculator():
 
         # ("+" -> add(num1, num2))
         result = operations[symbol](num1, num2)
-        print(f"{num1} {symbol} {num2} = {result}")
+        print(f"Result: {num1} {symbol} {num2} = {result}")
 
         choice = input(
-            f"Type 'y' to continue calculating with {result} or type 'n' to start a new calculation or 'q' to quit calculator: "
+            f"\nType 'y' to continue calculating with {result} or type 'n' to start a new calculation or 'q' to quit calculator: "
         )
         if choice == "y":
             num1 = result
