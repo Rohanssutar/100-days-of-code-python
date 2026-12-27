@@ -27,7 +27,7 @@ def calculator():
     num1 = float(input("What's your first number?: "))
 
     while True:
-        symbol = input("+\n-\n*\n/\nPick an operation or 'q' to quit: ").strip()
+        symbol = input("Pick an operation(+, -, *, /) or 'q' to quit: ").strip()
         if symbol.lower() == "q":
             print("See you next time!👋")
             break
